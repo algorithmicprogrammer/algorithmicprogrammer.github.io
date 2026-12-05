@@ -15,4 +15,34 @@
   .powered-by {
     display: none;
   }
+
+  /* Compact News section inspired by an academic personal homepage. */
+  .news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .news-item {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .news-item time {
+    color: var(--hb-primary, #5b21b6);
+    font-weight: 700;
+  }
+
+  .news-item p {
+    margin: 0;
+  }
+
+  @media (max-width: 640px) {
+    .news-item {
+      grid-template-columns: 5.5rem 1fr;
+      gap: 0.75rem;
+    }
+  }
 </style>

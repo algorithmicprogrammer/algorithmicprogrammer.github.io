@@ -35,12 +35,23 @@ sections:
         shape: circle # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: '📚 My Research'
+      title: 'News'
       subtitle: ''
       text: |-
-        I leverage my background in computer science and mathematics to develop novel computational frameworks to address social issues I care about. 
-
-        Please reach out to collaborate 😃
+        <div class="news-list">
+          <div class="news-item">
+            <time>Aug 2026</time>
+            <p>New preprint: <a href="/publications/open-ended-conformity/">The Evaluator is Part of the Experiment: Measuring Open-Ended LLM Conformity</a>.</p>
+          </div>
+          <div class="news-item">
+            <time>Apr 2026</time>
+            <p>Presenting research on computational redistricting at the Western Political Science Association Annual Meeting.</p>
+          </div>
+          <div class="news-item">
+            <time>Mar 2026</time>
+            <p>Presenting at the American Association of Geographers Annual Meeting in San Francisco.</p>
+          </div>
+        </div>
     design:
       columns: '1'
   - block: collection
