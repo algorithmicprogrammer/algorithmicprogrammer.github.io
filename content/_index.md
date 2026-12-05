@@ -67,7 +67,7 @@ sections:
       columns: 2
   - block: collection
     content:
-      title: Recent Papers
+      title: Publications
       text: ''
       filters:
         folders:
