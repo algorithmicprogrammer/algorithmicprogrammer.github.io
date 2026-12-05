@@ -43,9 +43,65 @@
     margin: 0;
   }
 
+  /* Publication rows: year/venue on the left, title and links on the right. */
+  .pub-list-item,
+  .view-citation {
+    margin: 0 !important;
+  }
+
+  .publication-item {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 1.25rem 0;
+  }
+
+  .publication-year {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #4b5563;
+  }
+
+  .publication-year > span {
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .publication-year small {
+    margin-top: 0.25rem;
+    font-size: 0.78rem;
+    line-height: 1.2;
+  }
+
+  .publication-details h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.12rem;
+    line-height: 1.35;
+  }
+
+  .publication-details h3 a {
+    font-weight: 700;
+  }
+
+  .publication-authors {
+    margin: 0 0 0.55rem;
+    color: #4b5563;
+    font-size: 0.92rem;
+  }
+
+  .publication-details .flex {
+    gap: 0.5rem;
+  }
+
   @media (max-width: 640px) {
     .news-item {
       grid-template-columns: 5.5rem 1fr;
+      gap: 0.75rem;
+    }
+
+    .publication-item {
+      grid-template-columns: 4.5rem minmax(0, 1fr);
       gap: 0.75rem;
     }
   }
