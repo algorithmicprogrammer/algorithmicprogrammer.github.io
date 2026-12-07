@@ -33,7 +33,7 @@ sections:
         <div class="news-list">
           <div class="news-item">
             <time>Dec 2026</time>
-            <p>Presenting my LLM reliability research at the Illinois Institute of Technology Graduate Student Seminar.</p>
+            <p>I presented my LLM reliability research at the Illinois Institute of Technology Graduate Student Seminar.</p>
           </div>
           <div class="news-item">
             <time>Nov 2026</time>
@@ -41,11 +41,11 @@ sections:
           </div>
           <div class="news-item">
             <time>Apr 2026</time>
-            <p>Presenting my computational redistricting research at the Western Political Science Association Annual Meeting.</p>
+            <p>I presented my computational redistricting research at the Western Political Science Association Annual Meeting.</p>
           </div>
           <div class="news-item">
             <time>Mar 2026</time>
-            <p>Presenting my computational redistricting research at the American Association of Geographers Annual Meeting.</p>
+            <p>I presented my computational redistricting research at the American Association of Geographers Annual Meeting.</p>
           </div>
         </div>
     design:
