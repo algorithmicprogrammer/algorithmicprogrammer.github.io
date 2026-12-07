@@ -48,6 +48,10 @@ sections:
             <p>I presented my computational redistricting research at the Mobilization: An International Quarterly Meeting.</p>
           </div>
           <div class="news-item">
+            <time>Jun 2026</time>
+            <p>I was featured in the Illinois Tech College of Computing Magazine.</p>
+          </div>
+          <div class="news-item">
             <time>Apr 2026</time>
             <p>I presented my computational redistricting research at the Western Political Science Association Annual Meeting.</p>
           </div>
