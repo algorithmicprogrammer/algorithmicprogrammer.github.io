@@ -40,6 +40,10 @@ sections:
             <p>My paper, "Configuration in Finite-Sample Redistricting Ensemble Inference: A Texas Case Study", was published in the ACM Digital Library.</p>
           </div>
           <div class="news-item">
+            <time>Oct 2026</time>
+            <p>I was notified that I was selected to recieve a $1,000 travel grant to attend the ACM SIGSPATIAL Conference.</p>
+          </div>
+          <div class="news-item">
             <time>Jun 2026</time>
             <p>I presented my computational redistricting research at the Mobilization: An International Quarterly Meeting.</p>
           </div>
