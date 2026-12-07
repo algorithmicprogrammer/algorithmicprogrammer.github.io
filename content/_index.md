@@ -41,7 +41,7 @@ sections:
           </div>
           <div class="news-item">
             <time>Oct 2026</time>
-            <p>I was notified that I was selected to recieve a $1,000 travel grant to attend the ACM SIGSPATIAL Conference.</p>
+            <p>I was notified that I was selected to recieve a $1,000 NSF travel grant to attend the ACM SIGSPATIAL Conference.</p>
           </div>
           <div class="news-item">
             <time>Jun 2026</time>
