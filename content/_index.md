@@ -1,117 +1,120 @@
 ---
-# Leave the homepage title empty to use the site title
-title: ''
-summary: ''
-date: 2022-10-24
-type: landing
-
+title: ""
+summary: ""
+date: "2022-10-24"
+type: "landing"
 design:
-  # Default section spacing
-  spacing: '6rem'
-
+  spacing: "6rem"
 sections:
-  - block: resume-biography-3
+  - block: "resume-biography-3"
     content:
-      # Choose a user profile to display (a folder name within `content/authors/`)
-      username: me
-      text: ''
+      username: "me"
+      text: ""
       headings:
-        about: 'About Me'
-        education: ''
-        interests: 'Research Interests'
+        about: "About Me"
+        education: ""
+        interests: "Research Interests"
     design:
-      # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:
         gradient_mesh:
           enable: true
-
-      # Name heading sizing to accommodate long or short names
       name:
-        size: md # Options: xs, sm, md, lg (default), xl
-
-      # Avatar customization
+        size: "md"
       avatar:
-        size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
-        shape: circle # Options: circle (default), square, rounded
-  - block: markdown
+        size: "medium"
+        shape: "circle"
+    ce: "section-6af4c952"
+    As: "section-fd4f69e7"
+  - block: "markdown"
     content:
-      title: 'News'
-      subtitle: ''
+      title: "News"
+      subtitle: ""
       text: |-
         <div class="news-list">
+          <div class="news-item">
+            <time>Dec 2026</time>
+            <p>Presenting my LLM reliability research at the Illinois Institute of Technology Graduate Student Seminar.</p>
+          </div>
           <div class="news-item">
             <time>Aug 2026</time>
             <p>New preprint: <a href="/publications/open-ended-conformity/">The Evaluator is Part of the Experiment: Measuring Open-Ended LLM Conformity</a>.</p>
           </div>
           <div class="news-item">
             <time>Apr 2026</time>
-            <p>Presenting research on computational redistricting at the Western Political Science Association Annual Meeting.</p>
+            <p>Presenting my computational redistricting research at the Western Political Science Association Annual Meeting.</p>
           </div>
           <div class="news-item">
             <time>Mar 2026</time>
-            <p>Presenting at the American Association of Geographers Annual Meeting in San Francisco.</p>
+            <p>Presenting my computational redistricting research at the American Association of Geographers Annual Meeting.</p>
           </div>
         </div>
     design:
-      columns: '1'
-  - block: collection
-    id: papers
+      columns: "1"
+    ce: "section-ce0a5da3"
+    As: "section-16258fc7"
+  - block: "collection"
     content:
-      title: Featured Papers
+      title: "Featured Papers"
       filters:
         folders:
-          - publications
+          - "publications"
         featured_only: true
     design:
-      view: article-grid
+      view: "article-grid"
       columns: 2
-  - block: collection
+    ce: "section-papers"
+    id: "papers"
+    As: "section-cf4480d1"
+  - block: "collection"
     content:
-      title: Publications
-      text: ''
+      title: "Publications"
+      text: ""
       filters:
         folders:
-          - publications
+          - "publications"
         exclude_featured: false
+      sort_by: "Date"
     design:
-      view: citation
-  - block: collection
-    id: talks
+      view: "citation"
+    ce: "section-3932879e"
+    As: "section-285a0833"
+  - block: "collection"
     content:
-      title: Presentations
+      title: "Presentations"
       filters:
         folders:
-          - events
+          - "events"
     design:
-      view: card
-  - block: collection
-    id: news
+      view: "card"
+    ce: "section-talks"
+    id: "talks"
+    As: "section-7cacf288"
+  - block: "collection"
     content:
-      title: Recent News
-      subtitle: ''
-      text: ''
-      # Page type to display. E.g. post, talk, publication...
-      page_type: blog
-      # Choose how many pages you would like to display (0 = all pages)
+      title: "Recent News"
+      subtitle: ""
+      text: ""
+      page_type: "blog"
       count: 10
-      # Filter on criteria
       filters:
-        author: ''
-        category: ''
-        tag: ''
+        author: ""
+        category: ""
+        tag: ""
         exclude_featured: false
         exclude_future: false
         exclude_past: false
-        publication_type: ''
-      # Choose how many pages you would like to offset by
+        publication_type: ""
       offset: 0
-      # Page order: descending (desc) or ascending (asc) date.
-      order: desc
+      order: "desc"
     design:
-      # Choose a layout view
-      view: card
-      # Reduce spacing
+      view: "card"
       spacing:
-        padding: [0, 0, 0, 0]
- 
+        padding:
+          - 0
+          - 0
+          - 0
+          - 0
+    ce: "section-news"
+    id: "news"
+    As: "section-00d195e3"
 ---
