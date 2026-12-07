@@ -59,6 +59,10 @@ sections:
             <time>Mar 2026</time>
             <p>I presented my computational redistricting research at the American Association of Geographers Annual Meeting.</p>
           </div>
+          <div class="news-item">
+            <time>Feb 2026</time>
+            <p>My story was featured on the Illinois Tech website.</p>
+          </div>
         </div>
     design:
       columns: "1"
