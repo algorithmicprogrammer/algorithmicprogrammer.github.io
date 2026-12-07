@@ -36,8 +36,8 @@ sections:
             <p>Presenting my LLM reliability research at the Illinois Institute of Technology Graduate Student Seminar.</p>
           </div>
           <div class="news-item">
-            <time>Aug 2026</time>
-            <p>New preprint: <a href="/publications/open-ended-conformity/">The Evaluator is Part of the Experiment: Measuring Open-Ended LLM Conformity</a>.</p>
+            <time>Nov 2026</time>
+            <p>My paper, "Configuration in Finite-Sample Redistricting Ensemble Inference: A Texas Case Study", was published in the ACM Digital Library.</p>
           </div>
           <div class="news-item">
             <time>Apr 2026</time>
