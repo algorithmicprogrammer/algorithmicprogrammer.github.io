@@ -16,7 +16,7 @@ sections:
       username: me
       text: ''
       headings:
-        about: ''
+        about: 'About Me'
         education: ''
         interests: 'Research Interests'
     design:
