@@ -40,19 +40,9 @@ links:
     id: 2608.04463
   - type: code
     url: https://github.com/algorithmicprogrammer/redistricting-ensemble-inference 
-  - type: slides
-    url: https://www.slideshare.net/
-  - type: dataset
-    url: "#"
-  - type: poster
-    url: "#"
-  - type: source
-    url: "#"
-  - type: video
-    url: https://youtube.com
   - type: custom
-    label: Custom Link
-    url: http://example.org
+    label: DOI
+    url: https://dl.acm.org/doi/10.1145/3849737.3849836
 image:
   focal_point: ""
   preview_only: false
