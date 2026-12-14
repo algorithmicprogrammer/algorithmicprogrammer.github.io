@@ -7,9 +7,9 @@ authors:
 date: 2026-11-02
 publishDate: 2026-08-01T00:00:00Z
 publication_types:
-  - article
-publication: ""
-publication_short: ""
+  - paper-conference
+publication: "Proceedings of the 9th ACM SIGSPATIAL International Workshop on GeoSpatial Simulation"
+publication_short: "GeoSim '26"
 abstract: Prior work on LLM conformity largely measures discrete answer flips
   under verifiable labels. Open-ended revisions require a different measurement
   strategy because answer quality is graded, latent, and judged imperfectly. We
