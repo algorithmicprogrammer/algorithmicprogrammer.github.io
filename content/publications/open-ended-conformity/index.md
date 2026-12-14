@@ -36,10 +36,6 @@ featured: true
 hugoblox:
   ids:
     arxiv: 2608.04463
-links:
-  - type: preprint
-    provider: arxiv
-    id: 2608.04463
 image:
   focal_point: ""
   preview_only: false
