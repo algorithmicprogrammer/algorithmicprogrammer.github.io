@@ -10,24 +10,21 @@ publication_types:
   - article
 publication: ""
 publication_short: ""
-abstract: Prior work on LLM conformity largely measures discrete answer flips
-  under verifiable labels. Open-ended revisions require a different measurement
-  strategy because answer quality is graded, latent, and judged imperfectly. We
-  introduce an experimental protocol implemented across a pooled main
-  peer-condition corpus and separately constructed decomposition corpora,
-  allowing us to separate ordinary re-answering, candidate-content exposure, a
-  bundled peer-presentation residual, and directional judge sensitivity to
-  visible peer context. Across four open-weight generators and three benchmarks,
-  all-wrong peer input produces the lowest-quality revisions in every
-  generator-dataset cell. Blind and informed ratings of identical answers also
-  differ by evaluator; one judge shifts toward the peer-endorsed position, two
-  shift away, one is approximately neutral, and GPT-4o and GPT-5.4-mini audits
-  are likewise non-neutral. Finally, an anchor audit shows that terse correct
-  anchors can be misread often enough to destabilize the latent scale unless
-  calibration is checked explicitly. These results support four conclusions;
-  these conclusions are that flip rates are insufficient as a complete measure
-  of open-ended conformity, wrong peers harm open-ended revision, evaluators are
-  not neutral, and anchor calibration is necessary.
+abstract: Simulation-based redistricting analysis evaluates an enacted redistricting
+  plan by comparing it with simulated alternatives. Even when a rank test has
+  finite-sample validity under a fixed simulation configuration, the conclusions
+  may still depend on how the simulation is configured. We study this phenomenon
+  using Texas' enacted congressional redistricting plan (PLANC2333) as a case
+  study. Our workflow combines a 9,712-precinct spatial graph, reversible
+  recombination, and Besag-Clifford finite-sample rank inference. We vary the
+  following configuration settings: trajectory length, independently generated
+  hub realizations, geographic constraints, and the statistic used to define
+  minority electoral opportunity. We find that variation in these configuration
+  settings can yield different plan comparisons. These results demonstrate our
+  simple central message: finite-sample validity does not imply configuration
+  robustness. We therefore recommend that simulation-based redistricting analyses
+  report the simulation configurations used and assess whether their conclusions
+  are robust across reasonable configuration choices.
 tags:
   - Computational Redistricting
 featured: true
