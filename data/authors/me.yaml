@@ -1,109 +1,128 @@
-schema: "hugoblox/author/v1"
-slug: "me"
+schema: hugoblox/author/v1
+slug: me
 is_owner: true
 name:
-  display: "Alicia Guerra"
-  given: "Alicia"
-  family: "Guerra"
-  alternate: ""
-  pronunciation: ""
-  pronouns: "She/Her/Hers"
+  display: Alicia Guerra
+  given: Alicia
+  family: Guerra
+  alternate: ''  # Example: 王伟
+  pronunciation: ''  # Example: Wáng Wěi
+  pronouns: She/Her/Hers
+postnominals:
+  - PhD
+  - MIEEE
 status:
   icon: "👩🏽‍💻"
-role: "Computational Statistician & AI Methodologist"
-bio: "Hi, I'm Alicia AKA Algorithmic Programmer. I am pursuing a master's degree in data science at Illinois Institute of Technology, where I am affiliated with the Yibo Hu Research Group and SoReMo Initiative. "
+role: Computational Statistician & AI Methodologist
+bio: |
+  Hi, I'm Alicia. I am pursuing a master's degree in data science at Illinois Institute of Technology, where
+  I am affiliated with Yibo Hu Research Group and the SoReMo Initiative.
+
 affiliations:
-  - name: "Illinois Institute of Technology"
-    url: "https://www.iit.edu/"
+  - name: Illinois Institute of Technology
+    url: https://www.iit.edu/
+
 links:
-  - icon: "at-symbol"
-    url: "mailto:algorithmic@algorithmicprogrammer.com"
-    label: "E-mail Me"
-  - icon: "brands/github"
-    url: "https://github.com/algorithmicprogrammer"
-  - icon: "brands/linkedin"
-    url: "https://www.linkedin.com/in/algorithmicprogrammer"
-  - icon: "academicons/google-scholar"
-    url: "https://scholar.google.com/citations?user=example"
-  - icon: "academicons/orcid"
-    url: "https://orcid.org/0009-0002-0025-9509"
+  - icon: at-symbol
+    url: mailto:algorithmic@algorithmicprogrammer.com
+    label: E-mail Me
+  - icon: brands/github
+    url: https://github.com/algorithmicprogrammer
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/algorithmicprogrammer
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=example
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0002-0025-9509
+
 interests:
-  - "Large Language Models"
-  - "Natural Language Processing"
-  - "Multi-Agent Systems"
-  - "Graph Theory"
-  - "Markov Chain Monte Carlo"
-  - "Bayesian Inference"
+  - Large Language Models 
+  - Natural Language Processing
+  - Multi-Agent Systems
+  - Graph Theory
+  - Markov Chain Monte Carlo 
+  - Bayesian Inference
+
 education:
-  - degree: "Master's Degree, Data Science"
-    institution: "Illinois Institute of Technology"
+  - degree: Master's Degree, Data Science
+    institution: Illinois Institute of Technology
     start: 2025
     end: 2027
-    summary: "3.88/4 GPA\n"
-  - degree: "Bachelor of Science, Liberal Arts"
-    institution: "Northern Arizona University"
+    summary: |
+      3.88/4 GPA
+  - degree: Bachelor of Science, Liberal Arts
+    institution: Northern Arizona University
     start: 2021
     end: 2023
-    summary: "Summa Cum Laude\n"
+    summary: |
+      Summa Cum Laude
     button:
-      text: "Download Diploma"
-      url: "/resume.pdf"
-      icon: "hero/arrow-down-tray"
+      text: Download Diploma
+      url: /resume.pdf
+      icon: hero/arrow-down-tray
+
 experience:
-  - role: "SoReMo Research Fellow"
-    org: "Illinois Institute of Technology"
-    start: "January 2026"
-    end: "May 2026"
-    summary: "Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.\n"
+  - role: SoReMo Research Fellow
+    org: Illinois Institute of Technology
+    start: January 2026
+    end: May 2026
+    summary: |
+      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
     button:
-      text: "View portfolio"
-      url: "/"
-      icon: "hero/arrow-down-tray"
-  - role: "Software Engineer"
-    org: "AudaExplore"
-    start: "August 2015"
-    end: "March 2016"
-    summary: "Worked on GPT-3 scaling. Co-authored paper on prompt engineering.\n"
-  - role: "Software Engineering Intern"
-    org: "AudaExplore"
-    start: "June 2015"
-    end: "August 2015"
-    summary: "Worked on GPT-3 scaling. Co-authored paper on prompt engineering.\n"
+      text: View portfolio
+      url: /
+      icon: hero/arrow-down-tray
+  - role: Software Engineer
+    org: AudaExplore
+    start: August 2015
+    end: March 2016
+    summary: |
+      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+  - role: Software Engineering Intern
+    org: AudaExplore
+    start: June 2015
+    end: August 2015
+    summary: |
+      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+
 skills:
-  - name: "Technical Skills"
+  - name: Technical Skills
     items:
-      - label: "Python"
+      - label: Python
         level: 5
-      - label: "numpy"
+      - label: numpy
         level: 5
-      - label: "pandas"
+      - label: pandas
         level: 5
-  - name: "Research & Communication"
+  - name: Research & Communication
     items:
-      - label: "Academic Writing"
+      - label: Academic Writing
         level: 5
-      - label: "Conference Presentations"
+      - label: Conference Presentations
         level: 4
-      - label: "Grant Proposals"
+      - label: Grant Proposals
         level: 4
+
 languages:
-  - name: "English"
+  - name: English
     level: 5
-    label: "Native"
-  - name: "Spanish"
+    label: Native
+  - name: Spanish
     level: 5
-    label: "Native"
-  - name: "French"
+    label: Native
+  - name: French
     level: 3
-    label: "Proficient"
+    label: Proficient
+
 awards:
-  - title: "NSF Travel Grant Recipient"
-    awarder: "National Science Foundation"
+  - title: NSF Travel Grant Recipient
+    awarder: National Science Foundation
     date: "November 2026"
-    summary: "I was selected to recieve a $1,000 travel grant from the National Science Foundation to present my research at the ACM SIGSPATIAL Conference."
-    icon: "hero/trophy"
-  - title: "Google Cloud Next Student Leader"
-    awarder: "Google"
+    summary: I was selected to recieve a $1,000 travel grant from the National Science Foundation to present my research at the ACM SIGSPATIAL Conference.
+    icon: hero/trophy
+  - title: Google Cloud Next Student Leader
+    awarder: Google
     date: "April 2024"
-    summary: "I was one of 500 students from around the world who was fully funded by Google to attend Google Cloud Next 2024 in Las Vegas, Nevada."
-    icon: "hero/trophy"
+    summary: I was one of 500 students from around the world who was fully funded by Google to attend Google Cloud Next 2024 in Las Vegas, Nevada.
+    icon: hero/trophy
+
