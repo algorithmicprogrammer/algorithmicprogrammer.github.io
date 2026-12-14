@@ -37,9 +37,6 @@ hugoblox:
 links:
   - type: code
     url: https://github.com/algorithmicprogrammer/redistricting-ensemble-inference 
-  - type: custom
-    label: DOI
-    url: https://dl.acm.org/doi/10.1145/3849737.3849836
 image:
   focal_point: ""
   preview_only: false
