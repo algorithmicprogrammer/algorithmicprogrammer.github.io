@@ -39,7 +39,7 @@ links:
     provider: arxiv
     id: 2608.04463
   - type: code
-    url: https://github.com/HugoBlox/kit
+    url: https://github.com/algorithmicprogrammer/redistricting-ensemble-inference 
   - type: slides
     url: https://www.slideshare.net/
   - type: dataset
