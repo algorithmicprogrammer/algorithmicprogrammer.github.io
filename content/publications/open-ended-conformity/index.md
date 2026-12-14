@@ -40,21 +40,6 @@ links:
   - type: preprint
     provider: arxiv
     id: 2608.04463
-  - type: code
-    url: https://github.com/HugoBlox/kit
-  - type: slides
-    url: https://www.slideshare.net/
-  - type: dataset
-    url: "#"
-  - type: poster
-    url: "#"
-  - type: source
-    url: "#"
-  - type: video
-    url: https://youtube.com
-  - type: custom
-    label: Custom Link
-    url: http://example.org
 image:
   focal_point: ""
   preview_only: false
