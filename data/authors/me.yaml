@@ -62,6 +62,12 @@ education:
       icon: hero/arrow-down-tray
 
 experience:
+  - role: Senior Student Researcher (Yibo Hu Research Group)
+    org: Illinois Institute of Technology
+    start: June 2026
+    end: Present
+    summary: |
+      Conducting research on trustworthy AI systems. 
   - role: SoReMo Research Fellow
     org: Illinois Institute of Technology
     start: January 2026
