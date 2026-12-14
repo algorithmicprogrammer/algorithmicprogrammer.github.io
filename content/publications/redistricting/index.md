@@ -6,9 +6,10 @@ authors:
   - Tianxiang Lu
 date: 2026-11-02
 publishDate: 2026-08-01T00:00:00Z
-publication_types:
-  - article
-publication: ""
+publication_types: ['paper-conference']
+publication: 
+  name: "Proceedings of the 9th ACM SIGSPATIAL International Conference on GeoSpatial Simulation"
+peer_reviewed: true
 publication_short: ""
 abstract: Prior work on LLM conformity largely measures discrete answer flips
   under verifiable labels. Open-ended revisions require a different measurement
