@@ -33,11 +33,8 @@ tags:
 featured: true
 hugoblox:
   ids:
-    arxiv: 2608.04463
+    doi: 10.1145/3849737.3849836
 links:
-  - type: preprint
-    provider: arxiv
-    id: 2608.04463
   - type: code
     url: https://github.com/algorithmicprogrammer/redistricting-ensemble-inference 
   - type: custom
