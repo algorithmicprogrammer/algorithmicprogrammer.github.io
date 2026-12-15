@@ -96,17 +96,6 @@ sections:
     As: "section-285a0833"
   - block: "collection"
     content:
-      title: "Presentations"
-      filters:
-        folders:
-          - "events"
-    design:
-      view: "card"
-    ce: "section-talks"
-    id: "talks"
-    As: "section-7cacf288"
-  - block: "collection"
-    content:
       title: "Recent News"
       subtitle: ""
       text: ""
