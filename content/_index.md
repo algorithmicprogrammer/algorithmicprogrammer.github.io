@@ -70,32 +70,6 @@ sections:
     As: "section-16258fc7"
   - block: "collection"
     content:
-      title: "Featured Papers"
-      filters:
-        folders:
-          - "publications"
-        featured_only: true
-    design:
-      view: "article-grid"
-      columns: 2
-    ce: "section-papers"
-    id: "papers"
-    As: "section-cf4480d1"
-  - block: "collection"
-    content:
-      title: "Publications"
-      text: ""
-      filters:
-        folders:
-          - "publications"
-        exclude_featured: false
-      sort_by: "Date"
-    design:
-      view: "citation"
-    ce: "section-3932879e"
-    As: "section-285a0833"
-  - block: "collection"
-    content:
       title: "Recent News"
       subtitle: ""
       text: ""
