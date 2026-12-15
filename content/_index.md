@@ -68,32 +68,4 @@ sections:
       columns: "1"
     ce: "section-ce0a5da3"
     As: "section-16258fc7"
-  - block: "collection"
-    content:
-      title: "Recent News"
-      subtitle: ""
-      text: ""
-      page_type: "blog"
-      count: 10
-      filters:
-        author: ""
-        category: ""
-        tag: ""
-        exclude_featured: false
-        exclude_future: false
-        exclude_past: false
-        publication_type: ""
-      offset: 0
-      order: "desc"
-    design:
-      view: "card"
-      spacing:
-        padding:
-          - 0
-          - 0
-          - 0
-          - 0
-    ce: "section-news"
-    id: "news"
-    As: "section-00d195e3"
 ---
