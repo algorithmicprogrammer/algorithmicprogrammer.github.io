@@ -1,7 +1,7 @@
 ---
 title: Papers
-date: 2026-12-14
 type: landing
+url: /papers/
 design:
   spacing: "6rem"
 sections:
