@@ -1,6 +1,6 @@
 ---
 title: Illinois Tech Student & Alumni Stories
-date: 2023-10-26
+date: 2026-02-24
 links:
   - type: link
     url: https://www.iit.edu/student-experience/student-and-alumni-stories/fully-integrated-online-workshop 
