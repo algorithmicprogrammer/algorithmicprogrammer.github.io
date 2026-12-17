@@ -1,13 +1,11 @@
 ---
-title: PyTorch
-date: 2023-10-26
+title: Illinois Tech News
+date: 2026-05-18
 links:
-  - type: site
-    url: https://github.com/pytorch/pytorch
+  - type: link
+    url: https://www.iit.edu/news/soremo-puts-student-research-action
 tags:
-  - Hugo
-  - HugoBlox
-  - Markdown
+  - Computational Redistricting
 ---
 
 PyTorch is a Python package that provides tensor computation (like NumPy) with strong GPU acceleration.
