@@ -20,7 +20,7 @@ main:
     url: cv/
     weight: 20
   - name: Media
-    url: projects/
+    url: /media/
     weight: 30
   - name: Courses
     url: courses/
