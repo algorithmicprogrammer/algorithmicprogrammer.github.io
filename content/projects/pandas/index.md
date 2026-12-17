@@ -1,9 +1,9 @@
 ---
-title: Pandas
+title: Illinois Tecg College of Computing Magazine 2026
 date: 2023-10-26
 links:
-  - type: site
-    url: https://github.com/pandas-dev/pandas
+  - type: link
+    url: https://issuu.com/illinois_tech/docs/college_of_computing_magazine_2026
 tags:
   - Hugo
   - HugoBlox
