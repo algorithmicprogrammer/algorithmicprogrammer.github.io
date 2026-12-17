@@ -1,15 +1,13 @@
 ---
-title: Illinois Tecg College of Computing Magazine 2026
-date: 2023-10-26
+title: Illinois Tech College of Computing Magazine 2026
+date: 2026-06-01
 links:
   - type: link
     url: https://issuu.com/illinois_tech/docs/college_of_computing_magazine_2026
 tags:
-  - Hugo
-  - HugoBlox
-  - Markdown
+  - Computational Computational Redistricting
 ---
 
-Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures.
+I was featured on page 6 of the Illinois Tech College of Computing Magazine 2026
 
 <!--more-->
