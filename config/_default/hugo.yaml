@@ -8,6 +8,9 @@ title: ''
 # Website URL
 baseURL: 'https://example.com/'
 
+permalinks:
+  projects: /media/:slug/
+
 ############################
 ## LANGUAGE
 ############################
