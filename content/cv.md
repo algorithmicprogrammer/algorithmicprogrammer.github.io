@@ -35,24 +35,24 @@ sections:
     content:
       title: Technology Stack
       text: |
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:16px;margin-top:24px;">
-          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:16px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
+        <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;">
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:12px 8px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python logo" width="56" height="56" loading="lazy">
             <span>Python</span>
           </div>
-          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:16px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:12px 8px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy logo" width="56" height="56" loading="lazy">
             <span>NumPy</span>
           </div>
-          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:16px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:12px 8px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas logo" width="56" height="56" loading="lazy">
             <span>pandas</span>
           </div>
-          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:16px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:12px 8px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch logo" width="56" height="56" loading="lazy">
             <span>PyTorch</span>
           </div>
-          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:16px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:12px 8px;border:1px solid rgba(127,127,127,.25);border-radius:8px;">
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn logo" width="56" height="56" loading="lazy">
             <span>scikit-learn</span>
           </div>
