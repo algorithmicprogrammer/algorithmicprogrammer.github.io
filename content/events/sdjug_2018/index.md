@@ -37,13 +37,13 @@ image:
 links:
   - icon: brands/youtube
     name: Video 
-    url: https://www.youtube.com/watch?v=9VEFzNGloBQ&t=55s
-
-# Link to your Markdown slides
-slides: "aag_2026"
+    url: https://www.youtube.com/watch?v=9VEFzNGloBQ
 
 projects: []
 ---
+
+{{< youtube 9VEFzNGloBQ >}}
+
 
 
 
