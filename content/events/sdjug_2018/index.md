@@ -30,10 +30,6 @@ tags:
 
 featured: true
 
-image:
-  caption: 'Presentation freedom with Markdown'
-  focal_point: Right
-
 links:
   - icon: brands/youtube
     name: Video 
