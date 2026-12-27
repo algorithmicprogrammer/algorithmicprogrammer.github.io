@@ -28,7 +28,8 @@ authors:
   - me
 
 tags:
-  - Computational Redistricting
+  - Finance
+  - Trading
 
 featured: true
 
