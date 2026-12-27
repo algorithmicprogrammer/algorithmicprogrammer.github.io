@@ -35,15 +35,9 @@ image:
   focal_point: Right
 
 links:
-  - icon: brands/github
-    name: Star on GitHub
-    url: https://github.com/HugoBlox/kit
   - icon: brands/youtube
-    name: Video Tutorial
-    url: https://www.youtube.com/
-  - icon: book-open
-    name: Documentation
-    url: https://docs.hugoblox.com/guides/slides/
+    name: Video 
+    url: https://www.youtube.com/watch?v=9VEFzNGloBQ&t=55s
 
 # Link to your Markdown slides
 slides: "aag_2026"
