@@ -1,6 +1,8 @@
 ---
 title: "April 2018 San Diego Java Users Group Meeting"
 date: '2018-04-01T00:00:00Z'
+layout: sdjug-video
+youtube_video_id: 9VEFzNGloBQ
 
 event_name: HugoBlox Showcase
 event_url: https://hugoblox.com
@@ -37,8 +39,6 @@ links:
 
 projects: []
 ---
-
-{{< youtube 9VEFzNGloBQ >}}
 
 
 
