@@ -15,7 +15,7 @@ address:
   postcode: '92123'
   country: United States
 
-summary: Discover how to create stunning, interactive presentations using simple Markdown — no PowerPoint, Keynote, or vendor lock-in required.
+summary: In April 2018, I gave a lecture on leveraging Java for trading and financial engineering at the San Diego Java Users Group Meeting. Keep in mind that this talk is almost a decade old, so some of the information may be outdated.
 abstract: |
   Join us to explore HugoBlox's revolutionary Markdown-based slide system. Create beautiful presentations with code syntax highlighting, math equations, animations, and dual-column layouts. Edit your slides in any text editor, version control them with Git, and present them anywhere with just a browser. Experience true presentation freedom.
 
