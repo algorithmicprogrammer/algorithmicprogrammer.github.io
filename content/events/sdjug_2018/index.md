@@ -9,10 +9,10 @@ event_url: https://hugoblox.com
 
 location: Online & In-Person
 address:
-  street: 450 Serra Mall
-  city: Stanford
+  street: 9001 Spectrum Center Blvd 
+  city: San Diego
   region: CA
-  postcode: '94305'
+  postcode: '92123'
   country: United States
 
 summary: Discover how to create stunning, interactive presentations using simple Markdown — no PowerPoint, Keynote, or vendor lock-in required.
