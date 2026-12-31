@@ -8,6 +8,5 @@ tags:
   - Computational Redistricting
 ---
 
-scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.
-
+My story was featured on the Illinois Institute of Technology website as a part of their series on Student & Alumni stories, where the stories of successful students and alumni are showcased. The article discusses my interdisciplinary journey into data science, my computational redistricting research, and how Illinois Tech's graduate program and faculty mentorship have enabled me to pursue my doctoral ambitions.
 <!--more-->
