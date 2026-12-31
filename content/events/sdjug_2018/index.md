@@ -4,7 +4,7 @@ date: '2018-04-01T00:00:00Z'
 layout: sdjug-video
 youtube_video_id: 9VEFzNGloBQ
 
-event_name: HugoBlox Showcase
+event_name: San Diego Java Users Group Meeting
 event_url: https://hugoblox.com
 
 location: Online & In-Person
