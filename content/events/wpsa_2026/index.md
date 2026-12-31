@@ -2,15 +2,15 @@
 title: "2026 Western Political Science Association Annual Meeting"
 date: '2017-01-01T00:00:00Z'
 
-event_name: HugoBlox Showcase
+event_name: 2026 Western Political Science Association Annual Meeting
 event_url: https://hugoblox.com
 
-location: Online & In-Person
+location: In-Person
 address:
-  street: 450 Serra Mall
-  city: Stanford
+  street: 1 Market Place
+  city: San Diego
   region: CA
-  postcode: '94305'
+  postcode: '92101'
   country: United States
 
 summary: Discover how to create stunning, interactive presentations using simple Markdown — no PowerPoint, Keynote, or vendor lock-in required.
@@ -34,16 +34,6 @@ image:
   caption: 'Presentation freedom with Markdown'
   focal_point: Right
 
-links:
-  - icon: brands/github
-    name: Star on GitHub
-    url: https://github.com/HugoBlox/kit
-  - icon: brands/youtube
-    name: Video Tutorial
-    url: https://www.youtube.com/
-  - icon: book-open
-    name: Documentation
-    url: https://docs.hugoblox.com/guides/slides/
 
 # Link to your Markdown slides
 slides: "aag_2026"
