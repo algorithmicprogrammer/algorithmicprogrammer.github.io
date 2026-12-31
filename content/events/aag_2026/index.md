@@ -34,6 +34,7 @@ image:
   caption: 'Presentation freedom with Markdown'
   focal_point: Right
 
+layout: aag-presentation
 
 # Link to your Markdown slides
 slides: "aag_2026"

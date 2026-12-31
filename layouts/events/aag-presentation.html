@@ -1,0 +1,71 @@
+{{ define "main" }}
+{{ partial "components/cover.html" . }}
+
+<div class="mx-auto flex max-w-screen-xl">
+  {{ partial "components/sidebar.html" (dict "context" . "no_sidebar" true) }}
+  {{ partial "components/toc.html" . }}
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
+    <main class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <h1 class="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
+
+      {{ with .Params.image }}
+        {{ $image := . }}
+        {{ with resources.Get $image.src }}
+          <div class="article-header article-container featured-image-wrapper mt-4 mb-16">
+            <div class="relative aspect-video w-full overflow-hidden">
+              <img class="h-full w-full object-cover" src="{{ .RelPermalink }}" alt="{{ $image.caption | default $.Title }}">
+            </div>
+          </div>
+        {{ end }}
+      {{ end }}
+
+      <div class="max-w-prose grid grid-cols-1 md:grid-cols-[200px_auto] gap-4 my-6">
+        {{ with .Params.summary }}
+          <div class="font-bold text-2xl">Summary</div>
+          <div>{{ . | markdownify }}</div>
+        {{ end }}
+        <div class="font-bold text-2xl">{{ i18n "date" }}</div>
+        <div>{{ partial "functions/get_event_dates" . }}</div>
+        {{ with .Params.event_name }}
+          <div class="font-bold text-2xl">{{ i18n "event" }}</div>
+          <div>
+            {{ with $.Params.event_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}
+            {{ . | markdownify }}
+            {{ with $.Params.event_url }}</a>{{ end }}
+          </div>
+        {{ end }}
+        {{ with .Params.location }}
+          <div class="font-bold text-2xl">{{ i18n "location" }}</div>
+          <div>
+            <p>{{ . | markdownify }}</p>
+            {{ with $.Params.address }}
+              <p>{{ partial "functions/get_address" (dict "root" $ "address" .) }}</p>
+            {{ end }}
+          </div>
+        {{ end }}
+      </div>
+
+      {{ with .Params.slides }}
+        {{ $slides := printf "content/slides/%s/index.md" . }}
+        {{ with site.GetPage $slides }}
+          {{ with .Content }}
+            <div class="prose prose-slate lg:prose-xl dark:prose-invert" data-pagefind-body>
+              {{ . }}
+            </div>
+          {{ end }}
+        {{ end }}
+      {{ end }}
+
+      <div class="prose prose-slate lg:prose-xl dark:prose-invert" data-pagefind-body>
+        {{ .Content }}
+      </div>
+
+      {{ partial "components/last-edited.html" . }}
+      <div class="container mx-auto prose prose-slate lg:prose-xl dark:prose-invert mt-5">
+        {{ .Scratch.Set "invert_pager" true }}
+        {{ partial "page_footer" . }}
+      </div>
+    </main>
+  </article>
+</div>
+{{ end }}
