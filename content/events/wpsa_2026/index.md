@@ -16,8 +16,8 @@ address:
 summary: I gave a poster presentation on my computational redistricting research at the 2026 Western Political Science Association Annual Meeting. I was able to discuss my work with San Diego Mayor Todd Gloria and other redistricting researchers.
 
 # Talk start and end times.
-event_start: '2026-04-18T13:00:00Z'
-event_end: '2026-04-18T15:00:00Z'
+event_start: '2026-04-03T13:15:00Z'
+event_end: '2026-04-03T15:00:00Z'
 event_all_day: false
 
 authors:
