@@ -3,7 +3,7 @@ title: "2026 Western Political Science Association Annual Meeting"
 date: '2017-01-01T00:00:00Z'
 
 event_name: 2026 Western Political Science Association Annual Meeting
-event_url: https://hugoblox.com
+event_url: https://www.wpsanet.org/index.php?option=com_jevents&task=icalrepeat.detail&evid=1&Itemid=115&year=2026&month=04&day=02&title=wpsa-2026-annual-conference&uid=f44ee02ad2c17efa475a6d2831f8d1f3
 
 location: In-Person
 address:
