@@ -13,9 +13,7 @@ address:
   postcode: '92101'
   country: United States
 
-summary: Discover how to create stunning, interactive presentations using simple Markdown — no PowerPoint, Keynote, or vendor lock-in required.
-abstract: |
-  Join us to explore HugoBlox's revolutionary Markdown-based slide system. Create beautiful presentations with code syntax highlighting, math equations, animations, and dual-column layouts. Edit your slides in any text editor, version control them with Git, and present them anywhere with just a browser. Experience true presentation freedom.
+summary: I gave a poster presentation on my computational redistricting research at the 2026 Western Political Science Association Annual Meeting. I was able to discuss my work with San Diego Mayor Todd Gloria and other redistricting researchers.
 
 # Talk start and end times.
 event_start: '2026-04-18T13:00:00Z'
