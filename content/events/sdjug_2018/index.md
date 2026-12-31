@@ -5,7 +5,7 @@ layout: sdjug-video
 youtube_video_id: 9VEFzNGloBQ
 
 event_name: San Diego Java Users Group Meeting
-event_url: https://hugoblox.com
+event_url: https://www.sdjug.org/2018-04-03
 
 location: Online & In-Person
 address:
@@ -20,7 +20,7 @@ abstract: |
   Join us to explore HugoBlox's revolutionary Markdown-based slide system. Create beautiful presentations with code syntax highlighting, math equations, animations, and dual-column layouts. Edit your slides in any text editor, version control them with Git, and present them anywhere with just a browser. Experience true presentation freedom.
 
 # Talk start and end times.
-event_start: '2018-04-03T19:00:00Z'
+event_start: '2018-04-03T19:15:00Z'
 event_end: '2018-04-03T21:00:00Z'
 event_all_day: false
 
