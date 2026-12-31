@@ -1,6 +1,6 @@
 ---
 title: "April 2018 San Diego Java Users Group Meeting"
-date: '2018-04-01T00:00:00Z'
+date: '2018-04-03T19:15:00Z'
 layout: sdjug-video
 youtube_video_id: 9VEFzNGloBQ
 
