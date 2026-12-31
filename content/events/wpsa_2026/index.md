@@ -28,6 +28,8 @@ tags:
 
 featured: true
 
+layout: aag-presentation
+
 image:
   caption: 'Presentation freedom with Markdown'
   focal_point: Right
