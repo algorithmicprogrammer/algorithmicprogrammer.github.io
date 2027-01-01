@@ -1,16 +1,16 @@
 ---
 title: "2026 Mobilization: An International Quarterly Annual Conference"
-date: 2026-06-22T20:42:24.022Z
+date: 2026-06-22T13:00:00.000Z
 draft: false
 
 event_name: "Conference, meetup, or seminar name"
 event_url: ""
 
-location: "City, Country or Online"
+location: "In-Person"
 address:
   street: ""
-  city: ""
-  region: ""
+  city: "San Diego"
+  region: "CA"
   postcode: ""
   country: ""
 
@@ -18,8 +18,8 @@ summary: "Why attend? State the value for participants."
 abstract: |
   Add the talk synopsis, key results, and logistics.
 
-event_start: 2026-06-22T20:42:24.022Z
-event_end: 2026-06-22T22:42:24.022Z
+event_start: 2026-06-22T13:00:00.000Z
+event_end: 2026-06-22T13:20:00.000Z
 event_all_day: false
 
 # Speakers are matched to profiles in content/authors/
