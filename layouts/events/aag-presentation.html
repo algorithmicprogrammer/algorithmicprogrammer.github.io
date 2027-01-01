@@ -8,15 +8,18 @@
     <main class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
       <h1 class="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
 
-      {{ with .Params.image }}
-        {{ $image := . }}
-        {{ with resources.Get $image.src }}
-          <div class="article-header article-container featured-image-wrapper mt-4 mb-16">
-            <div class="relative aspect-video w-full overflow-hidden">
-              <img class="h-full w-full object-cover" src="{{ .RelPermalink }}" alt="{{ $image.caption | default $.Title }}">
-            </div>
-          </div>
+      {{ $featured := .Resources.GetMatch "featured.*" }}
+      {{ if not $featured }}
+        {{ with .Params.image.src }}
+          {{ $featured = resources.Get . }}
         {{ end }}
+      {{ end }}
+      {{ with $featured }}
+        <div class="article-header article-container featured-image-wrapper mt-4 mb-16">
+          <div class="relative aspect-video w-full overflow-hidden">
+            <img class="h-full w-full object-cover" src="{{ .RelPermalink }}" alt="{{ $.Params.image.caption | default $.Title }}">
+          </div>
+        </div>
       {{ end }}
 
       <div class="max-w-prose grid grid-cols-1 md:grid-cols-[200px_auto] gap-4 my-6">
