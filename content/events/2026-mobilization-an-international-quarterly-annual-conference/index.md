@@ -18,8 +18,8 @@ summary: "Why attend? State the value for participants."
 abstract: |
   Add the talk synopsis, key results, and logistics.
 
-event_start: 2027-01-08T20:42:24.022Z
-event_end: 2027-01-08T22:42:24.022Z
+event_start: 2026-06-22T20:42:24.022Z
+event_end: 2026-06-22T22:42:24.022Z
 event_all_day: false
 
 # Speakers are matched to profiles in content/authors/
