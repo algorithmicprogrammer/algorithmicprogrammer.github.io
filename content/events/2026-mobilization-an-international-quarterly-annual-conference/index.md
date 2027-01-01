@@ -35,16 +35,6 @@ image:
   caption: "Optional image credit (Markdown supported)"
   focal_point: Center
 
-links:
-  - icon: brands/github
-    name: Demo or code
-    url: ""
-  - icon: brands/youtube
-    name: Recording
-    url: ""
-  - icon: book-open
-    name: Documentation
-    url: ""
 
 # Link to your Markdown slides (folder name in content/slides/)
 slides: ""
