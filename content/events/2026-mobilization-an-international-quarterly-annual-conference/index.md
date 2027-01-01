@@ -8,10 +8,10 @@ event_url: ""
 
 location: "In-Person"
 address:
-  street: ""
+  street: "Campanile, Park SDSU"
   city: "San Diego"
   region: "CA"
-  postcode: ""
+  postcode: "92182"
   country: ""
 
 summary: "Why attend? State the value for participants."
