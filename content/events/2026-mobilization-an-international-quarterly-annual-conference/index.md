@@ -1,7 +1,7 @@
 ---
 title: "2026 Mobilization: An International Quarterly Annual Conference"
 date: 2026-06-22T20:42:24.022Z
-draft: true
+draft: false
 
 event_name: "Conference, meetup, or seminar name"
 event_url: ""
@@ -27,8 +27,7 @@ authors:
   - me
 
 tags:
-  - Research Talks
-  - Community
+  - Computational Redistricting
 
 featured: false
 
